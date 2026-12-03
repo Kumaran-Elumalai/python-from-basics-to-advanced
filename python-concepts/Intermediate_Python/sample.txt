@@ -1,7 +1,2 @@
-Welcome to Python File Handling!
-Python is a popular programming language.File handling allows us to create, read, write and modify files.
-
-We can use the open() function to access files.
-Python supports different file modes such as read, write and append.
-
-Let's learn Python step by step!
+Hello, Python!
+File handling is easy with Python.
