@@ -1,0 +1,6 @@
+{
+    "name": "Steve",
+    "city": "Namma Bengaluru",
+    "skills": ["Python", "SQL", "Java"],
+    "is_active": true
+}
